@@ -30,7 +30,7 @@ Candidates come from a structured filter plus an FTS5 match, are scored on lexic
 
 ## Testing and evaluation
 
-- **152 automated tests in 12 test files** (pytest): authentication, extraction, retrieval, MCP tools, MCP protocol conformance over HTTP, the API, provider failure handling, consistency under interrupted writes and concurrency, and security (the API key never appears in responses, logs or the OpenAPI docs).
+- **173 automated tests in 12 test files** (pytest): authentication, extraction, retrieval, MCP tools, MCP protocol conformance over HTTP, the API, provider failure handling, consistency under interrupted writes and concurrency, and security (the API key never appears in responses, logs or the OpenAPI docs).
 - **Evaluation harnesses** for each contribution, each writing a result file that records the provider and the retrieval parameters used.
 
 Measured so far (offline, no API key, development machine):
